@@ -69,6 +69,7 @@ struct Task
 		grid.fillFromStream(inputStream, [](char ch){return int(ch - '0');});
 		inputStream.close();
 
+		//so it is kinda like 4D grid or smth
 		DynamicGrid<CellInfo<3>> weights;
 
 		weights.resize(grid.getWidth(), grid.getHeight());
