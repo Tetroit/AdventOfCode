@@ -126,9 +126,9 @@ struct vec<4, T> {
         std::array<T, 4> data;
     };
 
-    vec() : x{}, y{}, z{} {}
+    constexpr vec() : x{}, y{}, z{} {}
 
-    vec(T x, T y, T z, T w)
+    constexpr vec(T x, T y, T z, T w)
         : x(x), y(y), z(z), w(w) {}
 
     T& operator[](size_t index) {
@@ -261,9 +261,9 @@ struct vec<3, T> {
         std::array<T, 3> data;
     };
 
-    vec() : x{}, y{}, z{} {}
+    constexpr vec() : x{}, y{}, z{} {}
 
-    vec(T x, T y, T z)
+    constexpr vec(T x, T y, T z)
         : x(x), y(y), z(z) {}
 
     T& operator[](size_t index) {
@@ -381,9 +381,9 @@ struct vec<2, T> {
         std::array<T, 2> data;
     };
 
-    vec() : x{}, y{} {}
+    constexpr vec() : x{}, y{} {}
 
-    vec(T x, T y)
+    constexpr vec(T x, T y)
         : x(x), y(y) {}
 
     T& operator[](size_t index) {
